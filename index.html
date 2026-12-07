@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Finals Planner</title>
+  <meta name="theme-color" content="#f6f6f9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121217" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c5cff'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' stroke='white' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <div>
+        <h1>Finals Planner</h1>
+        <p class="sub" id="todayLabel"></p>
+      </div>
+      <div class="top-actions">
+        <div class="tabs" role="tablist">
+          <button role="tab" data-view="today" class="tab">Today</button>
+          <button role="tab" data-view="courses" class="tab">Courses</button>
+        </div>
+        <button class="icon-btn" id="menuBtn" aria-label="Menu" aria-haspopup="true">
+          <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>
+        </button>
+        <div class="menu" id="menu" hidden>
+          <label class="menu-item"><input type="checkbox" id="hideDone"> Hide finished tasks</label>
+          <button class="menu-item" id="exportBtn">Export progress</button>
+          <button class="menu-item" id="importBtn">Import progress</button>
+          <input type="file" id="importFile" accept="application/json,.json" hidden>
+          <button class="menu-item" id="resetOrderBtn">Reset my ordering</button>
+          <button class="menu-item danger" id="resetBtn">Reset all progress</button>
+          <div class="menu-sep"></div>
+          <div class="menu-note" id="planInfo"></div>
+        </div>
+      </div>
+    </div>
+    <div class="exams" id="exams"></div>
+  </header>
+
+  <main id="main"></main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="plan.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
