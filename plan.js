@@ -12,12 +12,13 @@
   - Bump `version` and add a line to `changelog` on every update.
 */
 window.PLAN = {
-  version: 2,
+  version: 3,
   updated: "2026-12-17",
   timezone: "Asia/Bahrain",
   changelog: [
     "v1 (Dec 7): First plan. ITCS347 weighted to practice from Brute Force on; ITCS333 weighted to JS functions, events and PHP; ITCS316, ITCS396 and MKT261 use spaced recall rounds.",
-    "v2 (Dec 17): Rescheduled everything into Dec 17 to 31 since nothing was ticked yet. Each task shows a rough time. ITCS316, ITCS333 and ITCS396 are learned by Dec 24, ITCS347 gets Dec 27 evening to Dec 29, MKT261 gets Dec 28 to 31. 20 overlapping tasks were merged or dropped."
+    "v2 (Dec 17): Rescheduled everything into Dec 17 to 31 since nothing was ticked yet. Each task shows a rough time. ITCS316, ITCS333 and ITCS396 are learned by Dec 24, ITCS347 gets Dec 27 evening to Dec 29, MKT261 gets Dec 28 to 31. 20 overlapping tasks were merged or dropped.",
+    "v3 (Dec 17): ITCS316 Ch 1 learned with Claude and rated easy (2/5). History is not examined. The past-exam lists task now targets usability-goal measures, and the mock must include a measures question."
   ],
 
   courses: [
@@ -30,11 +31,11 @@ window.PLAN = {
       color: "#7c5cff",
       focus: "Retention is the weak spot. Learn once, then recall from a blank page twice. Lists (goals, heuristics, principles) get flashcards.",
       chapters: [
-        { id: "316-01", title: "Ch 1 · What is Interaction Design?", difficulty: "medium", tasks: [
-          { id: "316-01-l1", type: "learn", date: "2026-12-17", text: "Read slides: good vs poor design, birth of HCI, UX, usability goals and UX goals · ~60 min" },
-          { id: "316-01-p1", type: "practice", date: "2026-12-17", text: "Flashcards: the 6 usability goals (effectiveness, efficiency, safety, utility, learnability, memorability) with their question for each · ~20 min" },
-          { id: "316-01-p2", type: "practice", date: "2026-12-21", guess: true, text: "Learnability measures and other lists seen in past exams (fill in once past finals are uploaded) · ~30 min" },
-          { id: "316-01-r1", type: "review", date: "2026-12-19", text: "Recall round 1: write every usability and UX goal from memory, then check · ~15 min" },
+        { id: "316-01", title: "Ch 1 · What is Interaction Design?", difficulty: "easy", tasks: [
+          { id: "316-01-l1", type: "learn", date: "2026-12-17", text: "Read slides: good vs poor design, UX, usability goals and UX goals (HCI history is not examined) · ~60 min" },
+          { id: "316-01-p1", type: "practice", date: "2026-12-17", text: "Flashcards: the 6 usability goals with their question, the ID definition word for word, and the 17 desirable UX goals (weak group: engaging, challenging, motivating, cognitively stimulating, provocative) · ~15 min" },
+          { id: "316-01-p2", type: "practice", date: "2026-12-21", text: "Past-exam style: measures for each usability goal (3+ measures each). Write the Vacation Planning 'Easy to learn' answer: measures, fulfilled or failed with examples, one question · ~25 min" },
+          { id: "316-01-r1", type: "review", date: "2026-12-19", text: "Recall round 1: write every usability goal, all 17 desirable and 10 undesirable UX goals, and the ID definition from memory, then check · ~20 min" },
           { id: "316-01-r2", type: "review", date: "2026-12-22", text: "Recall round 2: explain design principles (visibility, feedback, constraints, consistency, affordance) with an example each · ~20 min" }
         ]},
         { id: "316-02", title: "Ch 2 · Conceptualizing Interaction", difficulty: "medium", tasks: [
@@ -77,7 +78,7 @@ window.PLAN = {
           { id: "316-vd-r1", type: "review", date: "2026-12-20", text: "Recall round 1: visual design principles and terms · ~15 min" }
         ]},
         { id: "316-ex", title: "Exam prep", difficulty: "medium", tasks: [
-          { id: "316-ex-p1", type: "practice", date: "2026-12-25", text: "Mock exam (ask Claude for one) under timed conditions · ~120 min" },
+          { id: "316-ex-p1", type: "practice", date: "2026-12-25", text: "Mock exam (ask Claude for one, in the past paper's scenario format, including a usability-goal measures question) under timed conditions · ~120 min" },
           { id: "316-ex-r1", type: "review", date: "2026-12-25", text: "Final recall sweep: Ch 1, 2, 3 (goals, principles, conceptual models, cognition) plus the usability-goal flashcards · ~30 min" },
           { id: "316-ex-r2", type: "review", date: "2026-12-25", text: "Final recall sweep: Ch 4, 5, 6 (social, emotional, interface types) · ~30 min" },
           { id: "316-ex-r3", type: "review", date: "2026-12-25", text: "Final recall sweep: Ch 11, 15, Visual Design, then the cheat sheet and every flashcard list once · ~30 min" },
